@@ -21,6 +21,10 @@ app.use('/tasks', taskRoutes);
 
 app.use(errorHandler);
 
+app.get('/', (req, res) => {
+  res.send('Yea its yet another task manager for teams!');
+});
+
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
